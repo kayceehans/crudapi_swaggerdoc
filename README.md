@@ -1,5 +1,6 @@
 https://medium.com/@suganthi2496/fastapi-crud-operations-simplified-from-setup-to-implementation-c2d0b3449199
 
+https://www.bing.com/videos/riverview/relatedvideo?&q=python+uv+tutorial&&mid=57AF501AC935512F276E57AF501AC935512F276E&&FORM=VRDGAR
 
 1. PIP Install UV
 2. UV init crudapi_swaggerdoc
